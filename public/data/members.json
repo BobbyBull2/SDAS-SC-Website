@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-11-28T18:17:41.458Z",
-  "organizationTotal": 91,
-  "hiddenMembers": 3,
-  "publicMembers": 88,
+  "fetchedAt": "2026-11-29T18:46:16.806Z",
+  "organizationTotal": 93,
+  "hiddenMembers": 4,
+  "publicMembers": 89,
   "pagesFetched": 3,
   "members": [
+    {
+      "handle": "trxster728",
+      "avatar": "https://theverse.robertsspaceindustries.com/diak65eiawq8w/avatar.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/trxster728",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "RXXTD",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/RXXTD",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "GaugeTyrion",
       "avatar": "https://robertsspaceindustries.com/media/ikbor4gp0vvwdr/avatar/Wendigo.png",
@@ -372,13 +386,6 @@
       "avatar": "https://robertsspaceindustries.com/media/cc2mcy88tyqszr/avatar/Ef5a90cb-Eddb-46a8-A71a-5776629df864.jpg",
       "profile": "https://robertsspaceindustries.com/citizens/Cummander_Shepard",
       "rank": "Prospect",
-      "roles": []
-    },
-    {
-      "handle": "Azazyle",
-      "avatar": "https://robertsspaceindustries.com/media/5a1obzlrcfjdjr/avatar/NERV_Logo.png",
-      "profile": "https://robertsspaceindustries.com/citizens/Azazyle",
-      "rank": "Sgt. At Arms",
       "roles": []
     },
     {
