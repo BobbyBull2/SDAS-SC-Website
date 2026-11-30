@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-11-29T18:46:16.806Z",
-  "organizationTotal": 93,
+  "fetchedAt": "2026-11-30T23:28:36.932Z",
+  "organizationTotal": 94,
   "hiddenMembers": 4,
-  "publicMembers": 89,
+  "publicMembers": 90,
   "pagesFetched": 3,
   "members": [
+    {
+      "handle": "oxfdad784",
+      "avatar": "https://theverse.robertsspaceindustries.com/fv13ye6h5o6tm/avatar.png",
+      "profile": "https://robertsspaceindustries.com/citizens/oxfdad784",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "trxster728",
       "avatar": "https://theverse.robertsspaceindustries.com/diak65eiawq8w/avatar.jpg",
