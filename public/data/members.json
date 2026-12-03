@@ -1,12 +1,47 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-02T08:05:35.477Z",
-  "organizationTotal": 94,
+  "fetchedAt": "2026-12-03T12:43:18.525Z",
+  "organizationTotal": 96,
   "hiddenMembers": 4,
-  "publicMembers": 90,
+  "publicMembers": 92,
   "pagesFetched": 3,
   "members": [
+    {
+      "handle": "Clawman9792",
+      "avatar": "https://theverse.robertsspaceindustries.com/l43d57yhm1wik/avatar.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/Clawman9792",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "TboneofSyn",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/TboneofSyn",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "Zarosium",
+      "avatar": "https://theverse.robertsspaceindustries.com/tremymlju4dfd/avatar.jpeg",
+      "profile": "https://robertsspaceindustries.com/citizens/Zarosium",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "Claimer_of_souls",
+      "avatar": "https://theverse.robertsspaceindustries.com/5vzm4jybgpkj8/avatar.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/Claimer_of_souls",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "BaconWaafflez",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/BaconWaafflez",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "oxfdad784",
       "avatar": "https://theverse.robertsspaceindustries.com/fv13ye6h5o6tm/avatar.png",
@@ -57,31 +92,10 @@
       "roles": []
     },
     {
-      "handle": "L0c0jellybean",
-      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
-      "profile": "https://robertsspaceindustries.com/citizens/L0c0jellybean",
-      "rank": "Prospect",
-      "roles": []
-    },
-    {
-      "handle": "UrainusMuffin",
-      "avatar": "https://robertsspaceindustries.com/media/05gdtw84jv18vr/avatar/N2543180001001_001.jpg",
-      "profile": "https://robertsspaceindustries.com/citizens/UrainusMuffin",
-      "rank": "Prospect",
-      "roles": []
-    },
-    {
       "handle": "NovaCoreExtreme",
       "avatar": "https://robertsspaceindustries.com/media/fp6r12k33iw37r/avatar/25fb42a9-246f-4d23-8635-6787357a2ffe.jpg",
       "profile": "https://robertsspaceindustries.com/citizens/NovaCoreExtreme",
       "rank": "Patch",
-      "roles": []
-    },
-    {
-      "handle": "KnownGeeksta",
-      "avatar": "https://robertsspaceindustries.com/media/wgg4eays60qy5r/avatar/Bpanther.jpg",
-      "profile": "https://robertsspaceindustries.com/citizens/KnownGeeksta",
-      "rank": "Prospect",
       "roles": []
     },
     {
