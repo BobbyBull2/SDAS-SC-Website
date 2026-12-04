@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-03T12:43:18.525Z",
+  "fetchedAt": "2026-12-04T19:14:54.265Z",
   "organizationTotal": 96,
-  "hiddenMembers": 4,
-  "publicMembers": 92,
+  "hiddenMembers": 5,
+  "publicMembers": 91,
   "pagesFetched": 3,
   "members": [
     {
@@ -490,13 +490,6 @@
       "handle": "Kronos_Hawken",
       "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
       "profile": "https://robertsspaceindustries.com/citizens/Kronos_Hawken",
-      "rank": "Prospect",
-      "roles": []
-    },
-    {
-      "handle": "Existent_0",
-      "avatar": "https://robertsspaceindustries.com/media/7t8ogf6l8reotr/avatar/288fe7ad-06a5-42d4-B129-A9fc9109f9d4.png",
-      "profile": "https://robertsspaceindustries.com/citizens/Existent_0",
       "rank": "Prospect",
       "roles": []
     },
