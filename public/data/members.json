@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-05T18:50:30.493Z",
-  "organizationTotal": 96,
-  "hiddenMembers": 5,
-  "publicMembers": 91,
-  "pagesFetched": 3,
+  "fetchedAt": "2026-12-06T18:46:50.464Z",
+  "organizationTotal": 99,
+  "hiddenMembers": 6,
+  "publicMembers": 93,
+  "pagesFetched": 4,
   "members": [
+    {
+      "handle": "Voidstalker1",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/Voidstalker1",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "WereSmert",
+      "avatar": "https://robertsspaceindustries.com/media/80kj2snyagervr/avatar/59868.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/WereSmert",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "Clawman9792",
       "avatar": "https://theverse.robertsspaceindustries.com/l43d57yhm1wik/avatar.jpg",
