@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-18T16:22:55.862Z",
-  "organizationTotal": 99,
+  "fetchedAt": "2026-12-19T15:30:20.694Z",
+  "organizationTotal": 100,
   "hiddenMembers": 6,
-  "publicMembers": 93,
+  "publicMembers": 94,
   "pagesFetched": 4,
   "members": [
+    {
+      "handle": "Vandur909",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/Vandur909",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "Voidstalker1",
       "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
