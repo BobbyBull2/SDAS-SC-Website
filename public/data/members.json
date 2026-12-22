@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-20T15:43:37.995Z",
-  "organizationTotal": 100,
+  "fetchedAt": "2026-12-22T17:36:44.351Z",
+  "organizationTotal": 101,
   "hiddenMembers": 6,
-  "publicMembers": 94,
+  "publicMembers": 95,
   "pagesFetched": 4,
   "members": [
+    {
+      "handle": "kaiser85",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/kaiser85",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "Vandur909",
       "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
