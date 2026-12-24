@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-23T17:27:49.080Z",
-  "organizationTotal": 101,
-  "hiddenMembers": 6,
-  "publicMembers": 95,
+  "fetchedAt": "2026-12-24T17:21:09.492Z",
+  "organizationTotal": 104,
+  "hiddenMembers": 7,
+  "publicMembers": 97,
   "pagesFetched": 4,
   "members": [
+    {
+      "handle": "Aselia",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "profile": "https://robertsspaceindustries.com/citizens/Aselia",
+      "rank": "Prospect",
+      "roles": []
+    },
+    {
+      "handle": "TheFryGuyy",
+      "avatar": "https://robertsspaceindustries.com/media/08d8y1py4vrzir/avatar/89c03742-9033-473d-9089-B6a87a9cc663.png",
+      "profile": "https://robertsspaceindustries.com/citizens/TheFryGuyy",
+      "rank": "Prospect",
+      "roles": []
+    },
     {
       "handle": "kaiser85",
       "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
