@@ -1,19 +1,12 @@
 {
   "schemaVersion": 1,
   "source": "https://robertsspaceindustries.com/en/orgs/SDAS/members",
-  "fetchedAt": "2026-12-28T20:55:28.912Z",
-  "organizationTotal": 104,
+  "fetchedAt": "2026-12-29T18:09:01.577Z",
+  "organizationTotal": 103,
   "hiddenMembers": 8,
-  "publicMembers": 96,
+  "publicMembers": 95,
   "pagesFetched": 4,
   "members": [
-    {
-      "handle": "TheFryGuyy",
-      "avatar": "https://robertsspaceindustries.com/media/08d8y1py4vrzir/avatar/89c03742-9033-473d-9089-B6a87a9cc663.png",
-      "profile": "https://robertsspaceindustries.com/citizens/TheFryGuyy",
-      "rank": "Prospect",
-      "roles": []
-    },
     {
       "handle": "kaiser85",
       "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
